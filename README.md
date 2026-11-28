@@ -18,7 +18,7 @@
 
 # SX SMS B0MB3R
 
-> **A high-performance, proxy-aware SMS flooding toolkit for authorized red-team engagements.**
+> **A high-performance, proxy-aware SMS fl00ding toolkit.**
 >
 > Built for **Iranian (IR) numbers** — `+98` / `0` prefix handling is baked in.
 >
