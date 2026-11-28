@@ -606,6 +606,8 @@ Not in this version. Reload the tool to re-read `proxies.txt`.
 - **Locking:** `parking_lot`
 - **CLI:** `std` (no `clap` in this build — prompts are enough)
 
+> We recommend using this Telegram bot for SMS B0mB3r if you don't meet the requirements: @VoidConfig0_Bot
+
 > Built for the IR community. Handled with care. Tested in the dark.
 
 ---
